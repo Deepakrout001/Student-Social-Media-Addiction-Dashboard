@@ -6,7 +6,7 @@ PACKAGE CONTENTS
 
 Student Social Media Dashboard.pbix — Power BI report file containing the data model, report layout, theme, navigation and action icons, and visual assets.
 
-## Project overview, build steps, and usage instructions.
+## PROJECT OVERVIEW
 
 KEY FEATURES & PAGES
 
@@ -22,6 +22,7 @@ KEY FEATURES & PAGES
 
 - Student Profile (Drill-Through): Detailed record view filtered by Student_ID from Relationships & Conflict.
 
+<img width="990" height="554" alt="PBI SS 1" src="https://github.com/user-attachments/assets/12cffb9a-87cb-44ee-b33c-b7856387c152" />
 
 ## STEPS USED TO BUILD THE PROJECT
 
